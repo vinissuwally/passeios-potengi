@@ -1,0 +1,786 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Passeio Potengi</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="layout_principal">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <layout class="QVBoxLayout" name="layout_menu">
+      <property name="leftMargin">
+       <number>14</number>
+      </property>
+      <property name="topMargin">
+       <number>22</number>
+      </property>
+      <property name="rightMargin">
+       <number>14</number>
+      </property>
+      <property name="bottomMargin">
+       <number>14</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="lbl_logo">
+        <property name="minimumSize">
+         <size>
+          <width>160</width>
+          <height>90</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>160</width>
+          <height>90</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: #eee8ff; color: #514080; border: 1px dashed #514080; border-radius: 8px; font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>Logo de Turismo em Tons Lilás.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_titulo_menu">
+        <property name="font">
+         <font>
+          <pointsize>15</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #514080; background: transparent;</string>
+        </property>
+        <property name="text">
+         <string>Passeio Potengi</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_inicio">
+        <property name="styleSheet">
+         <string notr="true">background-color: #514080; color: white; border-radius: 10px; padding: 9px; font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Início</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_passeios">
+        <property name="styleSheet">
+         <string notr="true">background-color: #514080; color: white; border-radius: 10px; padding: 9px; font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Passeios</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_reservas">
+        <property name="styleSheet">
+         <string notr="true">background-color: #514080; color: white; border-radius: 10px; padding: 9px; font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Reservas</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="spacer_menu">
+        <property name="orientation">
+         <enum>Qt::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>40</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="lbl_nome_agencia">
+        <property name="styleSheet">
+         <string notr="true">color: #514080; background: transparent; font-weight: bold;</string>
+        </property>
+        <property name="text">
+         <string>Potengi Aventura</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QStackedWidget" name="stk_paginas">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="pagina_inicio">
+       <layout class="QVBoxLayout" name="layout_inicio">
+        <property name="leftMargin">
+         <number>24</number>
+        </property>
+        <property name="topMargin">
+         <number>24</number>
+        </property>
+        <property name="rightMargin">
+         <number>24</number>
+        </property>
+        <property name="bottomMargin">
+         <number>24</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_boas_vindas">
+          <property name="font">
+           <font>
+            <pointsize>21</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: #514080;</string>
+          </property>
+          <property name="text">
+           <string>Bem-vindo à Potengi Aventura!</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_subtitulo_inicio">
+          <property name="styleSheet">
+           <string notr="true">color: #666666;</string>
+          </property>
+          <property name="text">
+           <string>Organize trilhas e passeios de barco pela região do Potengi.</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="layout_cards_inicio">
+          <item>
+           <widget class="QFrame" name="card_passeios">
+            <property name="styleSheet">
+             <string notr="true">background-color: #eee8ff; border: 1px solid #c8b9f0; border-radius: 12px;</string>
+            </property>
+            <layout class="QVBoxLayout" name="layout_card_passeios">
+             <item>
+              <widget class="QLabel" name="lbl_titulo_qtd_passeios">
+               <property name="text">
+                <string>Passeios cadastrados</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lbl_qtd_passeios">
+               <property name="font">
+                <font>
+                 <pointsize>25</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #514080;</string>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_reservas">
+            <property name="styleSheet">
+             <string notr="true">background-color: #eee8ff; border: 1px solid #c8b9f0; border-radius: 12px;</string>
+            </property>
+            <layout class="QVBoxLayout" name="layout_card_reservas">
+             <item>
+              <widget class="QLabel" name="lbl_titulo_qtd_reservas">
+               <property name="text">
+                <string>Reservas realizadas</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lbl_qtd_reservas">
+               <property name="font">
+                <font>
+                 <pointsize>25</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #514080;</string>
+               </property>
+               <property name="text">
+                <string>0</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_faturamento">
+            <property name="styleSheet">
+             <string notr="true">background-color: #eee8ff; border: 1px solid #c8b9f0; border-radius: 12px;</string>
+            </property>
+            <layout class="QVBoxLayout" name="layout_card_faturamento">
+             <item>
+              <widget class="QLabel" name="lbl_titulo_faturamento">
+               <property name="text">
+                <string>Total faturado</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lbl_total_faturado_inicio">
+               <property name="font">
+                <font>
+                 <pointsize>21</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #514080;</string>
+               </property>
+               <property name="text">
+                <string>R$ 0,00</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="lbl_atalhos">
+          <property name="font">
+           <font>
+            <pointsize>15</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: #514080;</string>
+          </property>
+          <property name="text">
+           <string>Atalhos</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="layout_atalhos">
+          <item>
+           <widget class="QPushButton" name="btn_atalho_passeios">
+            <property name="styleSheet">
+             <string notr="true">background-color: #514080; color: white; border-radius: 8px; padding: 9px;</string>
+            </property>
+            <property name="text">
+             <string>Gerenciar passeios</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_atalho_reservas">
+            <property name="styleSheet">
+             <string notr="true">background-color: #514080; color: white; border-radius: 8px; padding: 9px;</string>
+            </property>
+            <property name="text">
+             <string>Nova reserva</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="spacer_inicio">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="pagina_passeios">
+       <layout class="QVBoxLayout" name="layout_passeios">
+        <property name="leftMargin">
+         <number>22</number>
+        </property>
+        <property name="topMargin">
+         <number>22</number>
+        </property>
+        <property name="rightMargin">
+         <number>22</number>
+        </property>
+        <property name="bottomMargin">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_titulo_passeios">
+          <property name="font">
+           <font>
+            <pointsize>20</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: #514080;</string>
+          </property>
+          <property name="text">
+           <string>Cadastro de passeios</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="layout_conteudo_passeios">
+          <item>
+           <widget class="QGroupBox" name="grupo_cadastro">
+            <property name="title">
+             <string>Cadastrar passeio</string>
+            </property>
+            <layout class="QFormLayout" name="form_cadastro">
+             <item row="0" column="0">
+              <widget class="QLabel" name="lbl_codigo">
+               <property name="text">
+                <string>Código:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLineEdit" name="txt_codigo">
+               <property name="placeholderText">
+                <string>Ex.: T01</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="0">
+              <widget class="QLabel" name="lbl_nome">
+               <property name="text">
+                <string>Nome:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="1">
+              <widget class="QLineEdit" name="txt_nome">
+               <property name="placeholderText">
+                <string>Nome do passeio</string>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="0">
+              <widget class="QLabel" name="lbl_preco">
+               <property name="text">
+                <string>Preço (R$):</string>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="1">
+              <widget class="QLineEdit" name="txt_preco">
+               <property name="placeholderText">
+                <string>Ex.: 35,00</string>
+               </property>
+              </widget>
+             </item>
+             <item row="3" column="0">
+              <widget class="QLabel" name="lbl_tipo">
+               <property name="text">
+                <string>Tipo:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="3" column="1">
+              <layout class="QVBoxLayout" name="layout_tipo">
+               <item>
+                <widget class="QRadioButton" name="rad_trilha">
+                 <property name="text">
+                  <string>Trilha (preço por pessoa)</string>
+                 </property>
+                 <property name="checked">
+                  <bool>true</bool>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QRadioButton" name="rad_barco">
+                 <property name="text">
+                  <string>Passeio de barco (preço por grupo)</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item row="4" column="0" colspan="2">
+              <widget class="QPushButton" name="btn_cadastrar">
+               <property name="styleSheet">
+                <string notr="true">background-color: #514080; color: white; border-radius: 8px; padding: 8px; font-weight: bold;</string>
+               </property>
+               <property name="text">
+                <string>Cadastrar passeio</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="layout_lista_passeios">
+            <item>
+             <widget class="QLabel" name="lbl_busca">
+              <property name="text">
+               <string>Buscar por nome:</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="txt_busca">
+              <property name="placeholderText">
+               <string>Digite o nome do passeio...</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_lista_passeios">
+              <property name="font">
+               <font>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>Passeios cadastrados</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QListWidget" name="lst_passeios"/>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn_remover">
+              <property name="styleSheet">
+               <string notr="true">background-color: #514080; color: white; border-radius: 8px; padding: 8px;</string>
+              </property>
+              <property name="text">
+               <string>Remover selecionado</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="spacer_passeios">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="pagina_reservas">
+       <layout class="QVBoxLayout" name="layout_reservas">
+        <property name="leftMargin">
+         <number>22</number>
+        </property>
+        <property name="topMargin">
+         <number>22</number>
+        </property>
+        <property name="rightMargin">
+         <number>22</number>
+        </property>
+        <property name="bottomMargin">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="lbl_titulo_reservas">
+          <property name="font">
+           <font>
+            <pointsize>20</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: #514080;</string>
+          </property>
+          <property name="text">
+           <string>Nova reserva</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="layout_conteudo_reservas">
+          <item>
+           <widget class="QGroupBox" name="grupo_nova_reserva">
+            <property name="title">
+             <string>Dados da reserva</string>
+            </property>
+            <layout class="QFormLayout" name="form_reserva">
+             <item row="0" column="0">
+              <widget class="QLabel" name="lbl_responsavel">
+               <property name="text">
+                <string>Responsável:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QLineEdit" name="txt_responsavel">
+               <property name="placeholderText">
+                <string>Nome do responsável</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="0">
+              <widget class="QLabel" name="lbl_escolher_passeio">
+               <property name="text">
+                <string>Passeio:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="1" column="1">
+              <widget class="QComboBox" name="cmb_passeio"/>
+             </item>
+             <item row="2" column="0">
+              <widget class="QLabel" name="lbl_pessoas">
+               <property name="text">
+                <string>Pessoas:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="2" column="1">
+              <widget class="QSpinBox" name="spn_pessoas">
+               <property name="minimum">
+                <number>1</number>
+               </property>
+               <property name="maximum">
+                <number>8</number>
+               </property>
+               <property name="value">
+                <number>1</number>
+               </property>
+              </widget>
+             </item>
+             <item row="3" column="0" colspan="2">
+              <widget class="QPushButton" name="btn_adicionar_item">
+               <property name="styleSheet">
+                <string notr="true">background-color: #514080; color: white; border-radius: 8px; padding: 7px;</string>
+               </property>
+               <property name="text">
+                <string>Adicionar passeio</string>
+               </property>
+              </widget>
+             </item>
+             <item row="4" column="0" colspan="2">
+              <widget class="QPushButton" name="btn_remover_item">
+               <property name="text">
+                <string>Remover item selecionado</string>
+               </property>
+              </widget>
+             </item>
+             <item row="5" column="0">
+              <widget class="QLabel" name="lbl_forma_pagamento">
+               <property name="text">
+                <string>Pagamento:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="5" column="1">
+              <widget class="QComboBox" name="cmb_pagamento">
+               <item>
+                <property name="text">
+                 <string>Pix</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Dinheiro</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Cartão</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+             <item row="6" column="0">
+              <widget class="QLabel" name="lbl_total_titulo">
+               <property name="text">
+                <string>Total:</string>
+               </property>
+              </widget>
+             </item>
+             <item row="6" column="1">
+              <widget class="QLabel" name="lbl_total">
+               <property name="font">
+                <font>
+                 <pointsize>14</pointsize>
+                 <bold>true</bold>
+                </font>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">color: #514080;</string>
+               </property>
+               <property name="text">
+                <string>R$ 0,00</string>
+               </property>
+              </widget>
+             </item>
+             <item row="7" column="0" colspan="2">
+              <layout class="QHBoxLayout" name="layout_botoes_reserva">
+               <item>
+                <widget class="QPushButton" name="btn_finalizar">
+                 <property name="styleSheet">
+                  <string notr="true">background-color: #514080; color: white; border-radius: 8px; padding: 8px; font-weight: bold;</string>
+                 </property>
+                 <property name="text">
+                  <string>Finalizar reserva</string>
+                 </property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btn_cancelar">
+                 <property name="text">
+                  <string>Cancelar</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <layout class="QVBoxLayout" name="layout_itens_reserva">
+            <item>
+             <widget class="QLabel" name="lbl_itens_titulo">
+              <property name="font">
+               <font>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>Itens da reserva</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QListWidget" name="lst_itens"/>
+            </item>
+            <item>
+             <widget class="QLabel" name="lbl_total_faturado">
+              <property name="font">
+               <font>
+                <bold>true</bold>
+               </font>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #514080;</string>
+              </property>
+              <property name="text">
+               <string>Total faturado: R$ 0,00</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="spacer_reservas">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
